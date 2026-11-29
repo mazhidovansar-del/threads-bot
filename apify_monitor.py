@@ -7,10 +7,11 @@ from apify_client import ApifyClient
 from openai import OpenAI
 
 # --- НАСТРОЙКИ ИЗ GITHUB SECRETS ---
-APIFY_TOKEN = os.environ["apify_api_MPy8ZeUMSzJsgPY7HKGpeNkpfSY3U70ltEa7"].strip()
-TG_BOT_TOKEN = os.environ["9152605044:AAGJUDtdJsZBkRTH1G2R7duB4A9Nt_BhJh4"].strip().removeprefix("bot")
+# --- НАСТРОЙКИ ИЗ GITHUB SECRETS ---
+APIFY_TOKEN = os.environ["APIFY_TOKEN"].strip()
+TG_BOT_TOKEN = os.environ["TG_BOT_TOKEN"].strip().removeprefix("bot")
 TG_CHAT_ID = os.environ.get("TG_CHAT_ID", "5251881599").strip()
-OPENAI_API_KEY = os.environ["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"].strip()
+OPENAI_API_KEY = os.environ["OPENAI_API_KEY"].strip()
 
 ACTOR_ID = "futurizerush/meta-threads-scraper"
 
