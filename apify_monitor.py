@@ -38,7 +38,7 @@ COMPETITOR_BIO_WORDS = (
     "продвижение сайтов",
 )
 
-MAX_POSTS_PER_RUN = 5   # свежие посты всегда в топе выдачи
+MAX_POSTS_PER_RUN = 10   # свежие посты всегда в топе выдачи
 MAX_POST_AGE_HOURS = 3  # запас 3 часа на случай задержки очереди GitHub Actions
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
